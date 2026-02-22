@@ -1,2 +1,1 @@
-# Lab_Tasks
-These tasks help me building logic and problem solving skills
+"#Lab_Tasks"  git init git add README.md
