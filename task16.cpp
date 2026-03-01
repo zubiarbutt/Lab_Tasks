@@ -1,22 +1,8 @@
 #include<iostream>
 using namespace std;
-int main ()
-	{ 
-		cout << "'.-.         ___ '" <<endl;
-		cout << " '  !_....._/'.-''"<<endl;
-		cout << "  '.'        /      ',"<<endl;
-		cout << "   ! ()   () !    .'  -._"<<endl;
-		cout << "  /)   .  () !   /     -.|"<<endl;
-		cout << "  |   -|-     ,;        <"<<endl;  
-		cout << "  ; .--      ,;|.    >  |"<<endl;
-		cout << " /          / ,|.-;. - '"<<endl;
-		cout << "(_/'       (_/ |."<<endl;
-		cout << "!   ,          '"<<endl;
-		cout << ">   !          !"<<endl;
-		cout << "(_,-'')  >  /"<<endl;
-		cout << " (_,'     .'"<<endl;
+	int main()
+	{
+		float aggregate = 88.87f;
+		cout << aggregate;		
 		return 0;
-
-}
-
-
+	}

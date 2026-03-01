@@ -1,19 +1,8 @@
 #include<iostream>
 using namespace std;
-int main ()
+	int main()
 	{
-		cout << "             ." << endl;
-		cout << "            .  ."<< endl;
-		cout << "           .    ."<< endl;
-		cout << "          .      ."<< endl;
-		cout << "         .        ."<< endl;
-		cout << "        .          ."<< endl;
-		cout << "       .            ."<< endl;
-		cout << "      .              ."<< endl;
-		cout << "     .                ."<< endl;
-		cout << "    . . . . . . . . . . ." << endl;
-return 0;
-
-}
-
-
+		char ch = 'E';
+		cout << ch;		
+		return 0;
+	}

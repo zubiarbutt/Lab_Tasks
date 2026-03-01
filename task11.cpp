@@ -2,17 +2,16 @@
 using namespace std;
 int main ()
 	{
-        cout << "--------------------------" <<endl;
-        cout << " _"<< endl;
-		cout << "(_)     ^___^" << endl;
-        cout << "   _    (0 0) \\_________"<<endl;
-        cout << "  (_)   (___) \\         )\\/\\"<< endl;
-        cout << "              ||-----w |"<<endl;
-        cout << "              ||       || " <<endl;
-
-
-return 0;
-
-}
-
-
+	int n;
+	int l,b,area;
+	int youCanPaint;
+	cout << "Enter the number square meter you can paint: ";
+	cin >>n ;
+	cout << "Enter the length of the wall: ";
+	cin >>l ;
+	cout << "Enter the width of the wall: ";
+	cin >>b;
+	area = l * b;
+	youCanPaint = n/ area;
+	cout << "The number of walls you can paint: " << youCanPaint;
+	}

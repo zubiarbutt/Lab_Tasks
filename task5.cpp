@@ -1,22 +1,16 @@
 #include <iostream>
 using namespace std;
+int main ()
+{
+	string name;
+	int weight;
+	int days;
+	cout << "Enter your name:";
+	cin >> name;
+	cout << "Enter the loss you want to loss: ";
+	cin >> weight;
+	days = weight * 15;
+	cout << name << " will required about " << days << "to completely loss the weight!!";	
+	return 0;
 
-int main() {
-
-    // Row 1
-    cout << "######     ###     ######    ##   ##    ###     ##   ## " << endl;
-
-    // Row 2
-    cout << "##   ##   ## ##    ##        ### ###   ## ##    ###  ## " << endl;
-
-    // Row 3
-    cout << "######   ##   ##   ##        #######  ##   ##   #### ## " << endl;
-
-    // Row 4
-    cout << "##       #######   ##        ## # ##  #######   ## #### " << endl;
-
-    // Row 5
-    cout << "##       ##   ##   ######    ##   ##  ##   ##   ##  ###" << endl;
-
-    return 0;
 }
